@@ -4,9 +4,13 @@
   "version": "v2.0.1",
   "commit_sha": "3294d026b8443613b6c6d00845e5c59ca31d50f9",
   "url": "https://github.com/PunGrumpy/cursor-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
-  "dependency_fingerprint": "sha256:3516c828fa65db900501de7e5407c508abd0abb436de14fa169167a37dec8981"
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/PunGrumpy/cursor-action/v2.0.1/sha256-89133e2274196ae7739e2afb968c33d0f0459e0ec797a58088486e4008fe7f12.tar.gz",
+    "sha256": "89133e2274196ae7739e2afb968c33d0f0459e0ec797a58088486e4008fe7f12",
+    "size_bytes": 4204
+  }
 }
